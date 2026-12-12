@@ -31,7 +31,7 @@ export default function Home() {
 
         <Band
           as="div"
-          innerClassName="flex min-h-14 flex-col justify-center gap-2 px-4 py-4 md:h-20 md:flex-row md:items-center md:justify-between md:px-10 md:py-0"
+          innerClassName="flex h-14 items-center justify-center px-4 md:h-20 md:justify-between md:px-10"
         >
           {promises.map((line, i) => (
             <TerminalLine key={line} className={i > 0 ? "hidden md:flex" : undefined}>

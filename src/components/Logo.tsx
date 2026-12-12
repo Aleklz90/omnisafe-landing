@@ -4,7 +4,7 @@
  */
 export function Logo() {
   return (
-    <a href="#top" className="flex items-center gap-3 py-[5px]" aria-label="OmniSafe">
+    <a href="#top" className="flex items-center gap-3 lg:py-[5px]" aria-label="OmniSafe">
       <span aria-hidden className="grid size-8 place-items-center bg-accent">
         <span className="size-3.5 border-[3px] border-neutral-100" />
       </span>

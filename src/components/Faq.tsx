@@ -23,7 +23,7 @@ export function Faq() {
                   aria-controls={`faq-panel-${i}`}
                   id={`faq-button-${i}`}
                   onClick={() => setOpen(isOpen ? null : i)}
-                  className="flex min-h-[68px] w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-neutral-90 md:px-10"
+                  className="flex min-h-16 w-full items-center gap-4 px-4 py-4 text-left transition-colors hover:bg-neutral-90 md:min-h-[68px] md:px-10"
                 >
                   <span className="type-mono w-6 text-accent">0{i + 1}</span>
                   <span className="type-h4 flex-1">{item.q}</span>
@@ -51,7 +51,7 @@ export function Faq() {
                     transition={{ duration: 0.25, ease: "easeOut" }}
                     className="overflow-hidden"
                   >
-                    <p className="type-body max-w-[720px] px-4 pb-10 text-neutral-20 md:px-10">
+                    <p className="type-body max-w-[720px] px-4 pb-6 text-neutral-20 md:px-10 md:pb-10">
                       {item.a}
                     </p>
                   </motion.div>

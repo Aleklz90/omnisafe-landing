@@ -36,6 +36,12 @@ footer wordmark vector, the 16px corner markers at section joins.
 direction tabs 02–06, principles 02–05, FAQ answers, contact heading and
 lead, hero rotating phrases 03–06, the “Як ми працюємо” lead.
 
-**Not built from a design yet:** mobile and tablet layouts are a responsive
-adaptation of the desktop frame; the Figma mobile frame (`236:2698`) has not
-been read. Signal link and legal page links are placeholders.
+**Mobile first.** Base styles are the 390px layout; `md:` (768) and `lg:`/`xl:`
+(1024/1280) add the tablet and desktop layouts. The mobile layout follows the
+structure and measurements of the Figma mobile frame (`236:2698`): floating
+nav bar, swipeable stat and step cards, directions as an accordion (tabs from
+`lg` up), two-column audience grid. Its exact colours, icons and any text that
+differs from desktop still need a full read of that frame. Tablet has no
+design and is interpolated.
+
+Signal link and legal page links are placeholders.

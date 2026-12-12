@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
 /**
- * Page rail: a full-width horizontal rule with a 1280px column bounded by
- * vertical rules, 80px gutters at 1440 (Figma: px-80 + bordered inner frame).
+ * Page band. Mobile: full-bleed with a top rule. From md up: a centred column
+ * (max 1280) bounded by vertical rules, with 40px then 80px gutters.
  */
 export function Band({
   id,
@@ -18,8 +18,8 @@ export function Band({
   as?: "section" | "div" | "footer";
 }) {
   return (
-    <Tag id={id} className={`border-t border-line px-4 md:px-10 xl:px-20 ${className}`}>
-      <div className={`mx-auto max-w-[1280px] border-x border-line ${innerClassName}`}>
+    <Tag id={id} className={`border-t border-line md:px-10 xl:px-20 ${className}`}>
+      <div className={`mx-auto max-w-[1280px] border-line md:border-x ${innerClassName}`}>
         {children}
       </div>
     </Tag>
@@ -31,7 +31,7 @@ export function Cursor() {
   return (
     <span
       aria-hidden
-      className="inline-block h-6 w-2.5 shrink-0 animate-blink bg-neutral-10"
+      className="inline-block h-5 w-2.5 shrink-0 animate-blink bg-neutral-10 md:h-6"
     />
   );
 }

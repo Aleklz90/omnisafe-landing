@@ -17,12 +17,13 @@ export const nav = [
 export const hero = {
   brand: "OmniSafe_",
   // TODO(copy): only the first two rotating phrases are confirmed in the design.
+  // Keep each phrase to 16 characters or fewer: that is what fits one line at 390px.
   phrases: [
     "Захист вашого ПК",
     "Захист смартфону",
     "Захист мережі",
     "Криптоплатежі",
-    "Кібергігієна/OSINT",
+    "Кібергігієна",
     "Фізична безпека",
   ],
   cta: { label: "Переглянути напрямки", href: "#directions" },
@@ -176,7 +177,11 @@ export const audienceHeading = {
   lead: "Люди й команди, для яких приватність є частиною безпеки.",
 };
 
-/** Column-major order, exactly as numbered in the design. */
+/**
+ * Numeric order. Mobile lays these out row by row in two columns, desktop
+ * column by column in three. (The desktop frame swaps 09 and 10; the mobile
+ * frame has them in order, which is what is used here.)
+ */
 export const audience = [
   ["ID_01", "Керівники"],
   ["ID_02", "Власники бізнесу"],
@@ -186,9 +191,8 @@ export const audience = [
   ["ID_06", "Власники крипти"],
   ["ID_07", "Криптоінвестори"],
   ["ID_08", "Юристи/адвокати"],
-  // The design numbers these two as ID_10 then ID_09; kept as drawn.
-  ["ID_10", "Віддалені працівники"],
   ["ID_09", "IT-фахівці"],
+  ["ID_10", "Віддалені працівники"],
   ["ID_11", "Публічні особи"],
   ["ID_12", "Інфлюенсери"],
 ] as const;

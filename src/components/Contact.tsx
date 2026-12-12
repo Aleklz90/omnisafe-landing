@@ -16,7 +16,7 @@ export function Contact() {
               href={c.href}
               target={c.href.startsWith("http") ? "_blank" : undefined}
               rel="noreferrer"
-              className="group flex h-20 items-center justify-between gap-4 px-4 transition-colors hover:bg-accent hover:text-neutral-100 md:px-10"
+              className="group flex h-16 items-center justify-between gap-4 px-4 transition-colors hover:bg-accent hover:text-neutral-100 md:h-20 md:px-10"
             >
               <span className="type-h4 flex flex-wrap gap-x-2">
                 <span>{c.name}</span>

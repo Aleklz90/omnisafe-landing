@@ -18,14 +18,18 @@ export function Steps() {
 
   return (
     <Band as="div">
-      <div ref={ref} className="relative grid sm:grid-cols-2 lg:grid-cols-4">
+      {/* Mobile: 240px cards in a horizontal snap scroller. lg+: four columns. */}
+      <div
+        ref={ref}
+        className="no-scrollbar relative grid snap-x snap-mandatory auto-cols-[240px] grid-flow-col overflow-x-auto md:auto-cols-[minmax(240px,1fr)] lg:auto-cols-auto lg:grid-flow-row lg:grid-cols-4 lg:overflow-visible"
+      >
         {steps.map((step, i) => (
           <article
             key={step.title}
-            className="row-span-3 -mt-px -ml-px grid grid-rows-subgrid border-t border-l border-line"
+            className={`row-span-3 grid snap-start grid-rows-subgrid border-line ${i > 0 ? "border-l" : ""}`}
           >
             <p
-              className="type-pixel px-4 py-6 leading-none! transition-colors duration-300 md:px-10"
+              className="type-pixel px-4 pt-4 pb-8 text-[80px]! leading-none! transition-colors duration-300 md:px-10 md:py-6"
               style={{
                 color: run ? "var(--color-accent)" : "var(--color-neutral-50)",
                 transitionDelay: `${i * STEP_S}s`,
@@ -33,11 +37,11 @@ export function Steps() {
             >
               0{i + 1}
             </p>
-            <div className="flex flex-col gap-2.5 border-t border-line px-4 py-6 md:px-10">
+            <div className="flex flex-col gap-2.5 px-4 pb-4 md:px-10 md:pb-6 lg:border-t lg:border-line lg:pt-6">
               <h3 className="type-h4">{step.title}</h3>
               <p className="type-body text-neutral-40">{step.text}</p>
             </div>
-            <div className="flex h-14 items-center border-t border-line px-4 md:h-20 md:px-10">
+            <div className="flex h-[52px] items-center border-t border-line px-4 md:h-20 md:px-10">
               <TerminalLine cursor={false}>{step.command}</TerminalLine>
             </div>
           </article>

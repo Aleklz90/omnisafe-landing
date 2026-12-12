@@ -11,7 +11,7 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative flex min-h-[720px] flex-col overflow-hidden bg-neutral-100 px-4 pt-28 pb-16 md:min-h-[800px] md:px-[120px] md:py-20"
+      className="relative flex min-h-[720px] flex-col overflow-hidden bg-neutral-100 px-4 pt-24 pb-6 md:min-h-[800px] md:px-[120px] md:py-20"
     >
       {/* TODO(asset): replace this gradient with the blurred "solution-01" image
           and the "New Project (1)" noise overlay exported from Figma. */}
@@ -31,7 +31,7 @@ export function Hero() {
           <span className="type-h1 bg-neutral-20 px-2 text-neutral-80 backdrop-blur-[2px]">
             {hero.brand}
           </span>
-          <span className="flex items-start gap-1.5 bg-neutral-0 px-2 md:gap-3">
+          <span className="flex items-start gap-2 bg-neutral-0 px-2 md:gap-3">
             <span className="type-mono text-neutral-100">0{index + 1}</span>
             <span className="type-h1 text-center text-neutral-80 md:whitespace-nowrap">
               <TypedPhrase phrases={hero.phrases} onIndex={setIndex} />
@@ -40,10 +40,10 @@ export function Hero() {
         </h1>
       </div>
 
-      <div className="relative flex justify-center">
+      <div className="relative flex justify-center px-2 md:px-0">
         <a
           href={hero.cta.href}
-          className="type-button flex h-11 items-center border border-neutral-0 px-4 text-neutral-0 transition-colors hover:bg-neutral-0 hover:text-neutral-100"
+          className="type-button flex h-[60px] w-full items-center justify-center border border-neutral-0 px-4 text-neutral-0 transition-colors hover:bg-neutral-0 hover:text-neutral-100 md:h-11 md:w-auto"
         >
           {hero.cta.label}
         </a>

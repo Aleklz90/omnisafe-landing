@@ -40,26 +40,32 @@ function CountUp({ stat }: { stat: Stat }) {
 
 export function Stats() {
   return (
-    <Band as="div" innerClassName="grid md:grid-cols-3">
+    // Mobile: 280px cards in a horizontal snap scroller. md+: three columns.
+    <Band
+      as="div"
+      innerClassName="no-scrollbar grid snap-x snap-mandatory auto-cols-[280px] grid-flow-col overflow-x-auto md:auto-cols-auto md:grid-flow-row md:grid-cols-3 md:overflow-visible"
+    >
       {stats.map((stat, i) => (
         <article
           key={stat.caption}
-          className={`row-span-3 grid grid-rows-subgrid ${i > 0 ? "border-t border-line md:border-t-0 md:border-l" : ""}`}
+          className={`row-span-3 grid snap-start grid-rows-subgrid border-line ${i > 0 ? "border-l" : ""}`}
         >
-          <div className="relative flex h-[200px] items-start gap-2 overflow-hidden px-4 pt-6 pb-8 md:h-[280px] md:px-10">
+          <div className="relative flex h-[152px] items-start gap-2 overflow-hidden p-4 md:h-[280px] md:px-10 md:pt-6 md:pb-8">
             {/* TODO(asset): add the noise overlay image from Figma over this glow */}
             <span
               aria-hidden
-              className="absolute top-1/2 left-1/2 h-[65px] w-[62%] -translate-x-1/2 -translate-y-1/2 rounded-[10px] bg-[#393a41] blur-[51px]"
+              className="absolute bottom-6 left-1/2 h-[35px] w-[80%] -translate-x-1/2 rounded-[10px] bg-[#393a41] blur-[40px] md:top-1/2 md:bottom-auto md:h-[65px] md:w-[62%] md:-translate-y-1/2 md:blur-[51px]"
             />
             <p className="type-pixel relative flex-1 text-accent">
               <CountUp stat={stat} />
             </p>
             {stat.delta && <p className="type-mono relative text-accent">{stat.delta}</p>}
           </div>
-          <p className="type-h4 border-t border-line px-4 py-6 md:px-10">{stat.caption}</p>
-          <div className="flex h-14 items-center border-t border-line px-4 md:h-20 md:px-10">
-            <TerminalLine>{stat.source}</TerminalLine>
+          <p className="type-h4 border-t border-line p-4 md:px-10 md:py-6">{stat.caption}</p>
+          <div className="flex h-[52px] items-center border-t border-line px-4 md:h-20 md:px-10">
+            <TerminalLine className="[&>span:last-child]:hidden md:[&>span:last-child]:inline-block">
+              {stat.source}
+            </TerminalLine>
           </div>
         </article>
       ))}
