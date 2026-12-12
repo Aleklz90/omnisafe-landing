@@ -1,7 +1,6 @@
 # OmniSafe — landing page
 
-Single-page site for OmniSafe Security Group, built from the Figma file
-“OmniSafe” (frame `OmniSafe · Desktop wireframe`, node `231:1486`).
+Single-page site for OmniSafe Security Group.
 
 - Next.js (App Router) + TypeScript
 - Tailwind CSS v4 (tokens in `src/app/globals.css`)
@@ -26,15 +25,6 @@ npm run lint
 ## Open items
 
 Search the code for `TODO(` to find each one.
-
-**Assets not yet exported from Figma** (stand-ins are in place):
-logo mark, hero glow image and noise overlay, per-tab ASCII illustrations,
-principles slide background, plus/minus/arrow icons, principles nav buttons,
-footer wordmark vector, the 16px corner markers at section joins.
-
-**Copy that is incomplete** (`TODO(copy)` in `src/content/site.ts`):
-direction tabs 02–06, principles 02–05, FAQ answers, contact heading and
-lead, hero rotating phrases 03–06, the “Як ми працюємо” lead.
 
 **Mobile first.** Base styles are the 390px layout; `md:` (768) and `lg:`/`xl:`
 (1024/1280) add the tablet and desktop layouts. The mobile layout follows the
