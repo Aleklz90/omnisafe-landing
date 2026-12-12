@@ -11,8 +11,18 @@ Single-page site for OmniSafe Security Group.
 npm install
 npm run dev     # http://localhost:3000
 npm run build
-npm run lint
 ```
+
+Checks (the same ones CI runs on every push and pull request):
+
+```bash
+npm run typecheck      # next typegen + tsc --noEmit
+npm run lint           # ESLint, zero warnings allowed
+npm run format:check   # Prettier; `npm run format` to fix
+```
+
+A pre-commit hook (husky + lint-staged) runs ESLint and Prettier on staged
+files.
 
 ## Structure
 
