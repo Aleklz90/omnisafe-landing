@@ -56,12 +56,12 @@ export function Stats() {
               aria-hidden
               className="absolute bottom-6 left-1/2 h-[35px] w-[80%] -translate-x-1/2 rounded-[10px] bg-[#393a41] blur-[40px] md:top-1/2 md:bottom-auto md:h-[65px] md:w-[62%] md:-translate-y-1/2 md:blur-[51px]"
             />
-            <p className="type-pixel relative flex-1 text-accent">
+            <p className="relative flex-1 type-pixel text-accent">
               <CountUp stat={stat} />
             </p>
-            {stat.delta && <p className="type-mono relative text-accent">{stat.delta}</p>}
+            {stat.delta && <p className="relative type-mono text-accent">{stat.delta}</p>}
           </div>
-          <p className="type-h4 border-t border-line p-4 md:px-10 md:py-6">{stat.caption}</p>
+          <p className="border-t border-line p-4 type-h4 md:px-10 md:py-6">{stat.caption}</p>
           <div className="flex h-[52px] items-center border-t border-line px-4 md:h-20 md:px-10">
             <TerminalLine className="[&>span:last-child]:hidden md:[&>span:last-child]:inline-block">
               {stat.source}

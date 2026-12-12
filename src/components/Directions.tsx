@@ -13,7 +13,7 @@ function Illustration({ index, className }: { index: number; className: string }
         aria-hidden
         className="absolute top-1/2 left-1/2 h-[45%] w-[85%] -translate-x-1/2 -translate-y-1/2 rounded-[10px] bg-neutral-60 opacity-40 blur-[51px]"
       />
-      <p aria-hidden className="type-pixel relative text-accent/60">
+      <p aria-hidden className="relative type-pixel text-accent/60">
         0{index + 1}
       </p>
     </div>
@@ -55,8 +55,8 @@ function DirectionsAccordion({
                 onClick={() => setActive(open ? -1 : i)}
                 className="flex min-h-[60px] w-full items-center gap-3 px-4 py-4 text-left"
               >
-                <span className="type-mono w-[21px] text-accent">0{i + 1}</span>
-                <span className={`type-h4 flex-1 ${open ? "text-neutral-0" : "text-neutral-30"}`}>
+                <span className="w-[21px] type-mono text-accent">0{i + 1}</span>
+                <span className={`flex-1 type-h4 ${open ? "text-neutral-0" : "text-neutral-30"}`}>
                   {d.title}
                 </span>
                 {/* TODO(asset): swap for Figma icons/Plus and icons/Minus */}
@@ -89,7 +89,7 @@ function DirectionsAccordion({
                       <p className="type-h3 text-neutral-5">{d.title}</p>
                       <p className="type-body text-neutral-20">{d.text}</p>
                     </div>
-                    <ul className="type-body border border-line">
+                    <ul className="border border-line type-body">
                       {d.features.map((f, k) => (
                         <li
                           key={f}
@@ -101,7 +101,7 @@ function DirectionsAccordion({
                     </ul>
                     <a
                       href="#contact"
-                      className="type-button flex h-11 items-center justify-center border border-neutral-0"
+                      className="flex h-11 items-center justify-center border border-neutral-0 type-button"
                     >
                       Консультація
                     </a>
@@ -164,7 +164,7 @@ function DirectionsTabs({
                 } ${selected ? "text-neutral-0" : "text-neutral-30 hover:text-neutral-0"}`}
               >
                 <span className="type-mono text-accent">0{i + 1}</span>
-                <span className="type-button w-full">{d.tab}</span>
+                <span className="w-full type-button">{d.tab}</span>
                 <span
                   aria-hidden
                   className={`absolute inset-x-0 top-0 h-1 origin-left bg-accent-bright transition-transform duration-300 ${
@@ -210,7 +210,7 @@ function DirectionsTabs({
                 <Illustration index={active} className="h-[440px]" />
               </motion.div>
             </AnimatePresence>
-            <ul className="type-body grid flex-1 grid-cols-3 overflow-hidden border-t border-line">
+            <ul className="grid flex-1 grid-cols-3 overflow-hidden border-t border-line type-body">
               {dir.features.map((f) => (
                 <li
                   key={f}

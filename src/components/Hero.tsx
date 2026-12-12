@@ -28,12 +28,12 @@ export function Hero() {
 
       <div className="pointer-events-none relative flex flex-1 flex-col items-center justify-center">
         <h1 className="flex flex-col items-center gap-2 md:gap-4">
-          <span className="type-h1 bg-neutral-20 px-2 text-neutral-80 backdrop-blur-[2px]">
+          <span className="bg-neutral-20 px-2 type-h1 text-neutral-80 backdrop-blur-[2px]">
             {hero.brand}
           </span>
           <span className="flex items-start gap-2 bg-neutral-0 px-2 md:gap-3">
             <span className="type-mono text-neutral-100">0{index + 1}</span>
-            <span className="type-h1 text-center text-neutral-80 md:whitespace-nowrap">
+            <span className="text-center type-h1 text-neutral-80 md:whitespace-nowrap">
               <TypedPhrase phrases={hero.phrases} onIndex={setIndex} />
             </span>
           </span>
@@ -43,7 +43,7 @@ export function Hero() {
       <div className="relative flex justify-center px-2 md:px-0">
         <a
           href={hero.cta.href}
-          className="type-button flex h-[60px] w-full items-center justify-center border border-neutral-0 px-4 text-neutral-0 transition-colors hover:bg-neutral-0 hover:text-neutral-100 md:h-11 md:w-auto"
+          className="flex h-[60px] w-full items-center justify-center border border-neutral-0 px-4 type-button text-neutral-0 transition-colors hover:bg-neutral-0 hover:text-neutral-100 md:h-11 md:w-auto"
         >
           {hero.cta.label}
         </a>

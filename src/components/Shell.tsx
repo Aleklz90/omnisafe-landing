@@ -47,7 +47,7 @@ export function TerminalLine({
   className?: string;
 }) {
   return (
-    <p className={`type-mono flex items-center gap-1 text-neutral-20 ${className}`}>
+    <p className={`flex items-center gap-1 type-mono text-neutral-20 ${className}`}>
       <span className="min-w-0 truncate">{children}</span>
       {cursor && <Cursor />}
     </p>
@@ -78,7 +78,7 @@ export function SectionHeading({
   const lines = typeof lead === "string" ? [lead] : lead;
   return (
     <Band id={id} innerClassName="flex flex-col items-start gap-2 px-4 py-10 md:px-10 md:py-20">
-      <h2 className="type-h2 bg-neutral-0 px-2 text-neutral-80">{title}</h2>
+      <h2 className="bg-neutral-0 px-2 type-h2 text-neutral-80">{title}</h2>
       {lines && (
         <p className={`type-h2 text-neutral-30 ${leadWidth}`}>
           {lines.map((line, i) => (

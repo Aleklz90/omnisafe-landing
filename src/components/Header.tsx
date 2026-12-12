@@ -36,7 +36,7 @@ export function Header() {
           id="mobile-menu"
           aria-label="Основна навігація"
           hidden={!open}
-          className="type-button flex flex-col items-center gap-4 pt-6 pb-3 text-neutral-5 [&[hidden]]:hidden"
+          className="flex flex-col items-center gap-4 pt-6 pb-3 type-button text-neutral-5 [&[hidden]]:hidden"
         >
           {nav.map((item) => (
             <a key={item.href} href={item.href} onClick={() => setOpen(false)}>
@@ -51,7 +51,7 @@ export function Header() {
         <Logo />
         <nav
           aria-label="Основна навігація"
-          className="type-button flex items-center gap-6 bg-white/[0.08] px-6 py-4 text-neutral-5 backdrop-blur-[3px]"
+          className="flex items-center gap-6 bg-white/[0.08] px-6 py-4 type-button text-neutral-5 backdrop-blur-[3px]"
         >
           {nav.map((item) => (
             <a key={item.href} href={item.href} className="transition-colors hover:text-accent">
@@ -61,7 +61,7 @@ export function Header() {
         </nav>
         <a
           href="#contact"
-          className="type-button flex h-11 items-center bg-accent px-4 text-neutral-100 transition-colors hover:bg-accent-bright"
+          className="flex h-11 items-center bg-accent px-4 type-button text-neutral-100 transition-colors hover:bg-accent-bright"
         >
           Консультація
         </a>

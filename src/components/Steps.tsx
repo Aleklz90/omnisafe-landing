@@ -21,7 +21,7 @@ export function Steps() {
       {/* Mobile: 240px cards in a horizontal snap scroller. lg+: four columns. */}
       <div
         ref={ref}
-        className="no-scrollbar relative grid snap-x snap-mandatory auto-cols-[240px] grid-flow-col overflow-x-auto md:auto-cols-[minmax(240px,1fr)] lg:auto-cols-auto lg:grid-flow-row lg:grid-cols-4 lg:overflow-visible"
+        className="relative no-scrollbar grid snap-x snap-mandatory auto-cols-[240px] grid-flow-col overflow-x-auto md:auto-cols-[minmax(240px,1fr)] lg:auto-cols-auto lg:grid-flow-row lg:grid-cols-4 lg:overflow-visible"
       >
         {steps.map((step, i) => (
           <article
@@ -29,7 +29,7 @@ export function Steps() {
             className={`row-span-3 grid snap-start grid-rows-subgrid border-line ${i > 0 ? "border-l" : ""}`}
           >
             <p
-              className="type-pixel px-4 pt-4 pb-8 text-[80px]! leading-none! transition-colors duration-300 md:px-10 md:py-6"
+              className="px-4 pt-4 pb-8 type-pixel text-[80px]! leading-none! transition-colors duration-300 md:px-10 md:py-6"
               style={{
                 color: run ? "var(--color-accent)" : "var(--color-neutral-50)",
                 transitionDelay: `${i * STEP_S}s`,

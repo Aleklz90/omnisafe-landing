@@ -25,8 +25,7 @@ export function Principles() {
   const [active, setActive] = useState(0);
   const reduce = useReducedMotion();
   const item = principles[active];
-  const go = (step: number) =>
-    setActive((a) => (a + step + principles.length) % principles.length);
+  const go = (step: number) => setActive((a) => (a + step + principles.length) % principles.length);
 
   // TODO(asset): the nav buttons stand in for Figma "Secondary Button"
   // (44×44 on mobile, 80×160 on desktop); the slide background image is not
@@ -68,10 +67,20 @@ export function Principles() {
         </AnimatePresence>
 
         <div className="relative flex gap-6 md:static">
-          <button type="button" className={`${navButton} md:left-0 md:border-l-0`} onClick={() => go(-1)} aria-label="Попередній принцип">
+          <button
+            type="button"
+            className={`${navButton} md:left-0 md:border-l-0`}
+            onClick={() => go(-1)}
+            aria-label="Попередній принцип"
+          >
             <Arrow dir="left" />
           </button>
-          <button type="button" className={`${navButton} md:right-0 md:border-r-0`} onClick={() => go(1)} aria-label="Наступний принцип">
+          <button
+            type="button"
+            className={`${navButton} md:right-0 md:border-r-0`}
+            onClick={() => go(1)}
+            aria-label="Наступний принцип"
+          >
             <Arrow dir="right" />
           </button>
         </div>

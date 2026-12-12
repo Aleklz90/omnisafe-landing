@@ -4,14 +4,32 @@ import { useRef } from "react";
 
 /** [row, column, label] for the hex codes scattered over the 80px grid. */
 const LABELS: [number, number, string][] = [
-  [1, 1, "A7F3C"], [1, 9, "D2E91"], [1, 12, "B8C4F"], [1, 15, "F1A6D"],
-  [2, 6, "C9E72"], [2, 10, "E4B8A"], [2, 14, "A3D5F"],
-  [3, 2, "F7C21"], [3, 4, "B2A9E"], [3, 13, "D6F43"],
-  [4, 0, "C1E8B"], [4, 16, "A9B72"],
-  [5, 1, "E3F6C"], [5, 16, "D8A14"],
-  [6, 6, "B5C9F"], [6, 12, "F2D7A"],
-  [7, 4, "C4A83"], [7, 8, "A6E1D"], [7, 9, "E8B52"], [7, 10, "D1F9C"], [7, 12, "B7A64"], [7, 17, "F5C3E"],
-  [8, 2, "C2D8A"], [8, 3, "A4F91"], [8, 6, "E6C7B"], [8, 14, "D9B35"],
+  [1, 1, "A7F3C"],
+  [1, 9, "D2E91"],
+  [1, 12, "B8C4F"],
+  [1, 15, "F1A6D"],
+  [2, 6, "C9E72"],
+  [2, 10, "E4B8A"],
+  [2, 14, "A3D5F"],
+  [3, 2, "F7C21"],
+  [3, 4, "B2A9E"],
+  [3, 13, "D6F43"],
+  [4, 0, "C1E8B"],
+  [4, 16, "A9B72"],
+  [5, 1, "E3F6C"],
+  [5, 16, "D8A14"],
+  [6, 6, "B5C9F"],
+  [6, 12, "F2D7A"],
+  [7, 4, "C4A83"],
+  [7, 8, "A6E1D"],
+  [7, 9, "E8B52"],
+  [7, 10, "D1F9C"],
+  [7, 12, "B7A64"],
+  [7, 17, "F5C3E"],
+  [8, 2, "C2D8A"],
+  [8, 3, "A4F91"],
+  [8, 6, "E6C7B"],
+  [8, 14, "D9B35"],
 ];
 
 const CELL = 80;
@@ -42,7 +60,10 @@ export function GridBackground({ labels = true }: { labels?: boolean }) {
     >
       <div
         className="absolute inset-0 opacity-40"
-        style={{ backgroundImage: lines("var(--color-line)"), backgroundSize: `${CELL}px ${CELL}px` }}
+        style={{
+          backgroundImage: lines("var(--color-line)"),
+          backgroundSize: `${CELL}px ${CELL}px`,
+        }}
       />
       {labels &&
         LABELS.map(([row, col, text]) => (
