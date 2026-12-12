@@ -5,7 +5,7 @@ import { GeistPixelSquare } from "geist/font/pixel";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OmniSafe Security Group — цифрова приватність, яку ви контролюєте",
+  title: "OmniSafe Security Group: цифрова приватність, яку ви контролюєте",
   description:
     "OmniSafe Security Group налаштовує захищене середовище, мережу та звички для людей і команд.",
 };

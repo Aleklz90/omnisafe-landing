@@ -1,4 +1,4 @@
-# OmniSafe — landing page
+# OmniSafe: landing page
 
 Single-page site for OmniSafe Security Group.
 
@@ -16,11 +16,11 @@ npm run lint
 
 ## Structure
 
-- `src/content/site.ts` — all copy and links
-- `src/components/` — one file per section (`Hero`, `Stats`, `Directions`,
+- `src/content/site.ts`: all copy and links
+- `src/components/`: one file per section (`Hero`, `Stats`, `Directions`,
   `Audience`, `Steps`, `Principles`, `Faq`, `Contact`, `Footer`) plus shared
   pieces in `Shell.tsx` (`Band`, `SectionHeading`, `TerminalLine`)
-- `src/app/page.tsx` — section order
+- `src/app/page.tsx`: section order
 
 ## Open items
 
